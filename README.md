@@ -46,3 +46,11 @@ app.js      ← UI グルー（DOM イベント → theory → audio）
 ## ライセンス
 
 MIT. See [LICENSE](./LICENSE).
+
+<!-- sen-publish:links -->
+## Links
+
+- 🌐 Demo: https://sen.ltd/portfolio/chord-progression-gen/
+- 📝 記事: https://qiita.com/sen-ltd/items/0f6e45eba8d14baedbeb
+- 📝 dev.to: https://dev.to/sendotltd/building-a-chord-progression-generator-in-the-browser-music-theory-in-js-sound-via-web-audio-api-519j
+<!-- /sen-publish:links -->
