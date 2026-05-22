@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chord Progression Generator</title>
+    <meta
+      name="description"
+      content="Pick a key, a scale, and a preset. Hear diatonic chord progressions played through the Web Audio API — pure music-theory logic, zero dependencies."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Chord Progression Generator</h1>
+    <p class="subtitle">
+      Diatonic chord progressions in any key, played live through the Web Audio API.
+    </p>
+
+    <div class="controls">
+      <label>
+        <span>Key</span>
+        <select id="keySel"></select>
+      </label>
+      <label>
+        <span>Scale</span>
+        <select id="scaleSel"></select>
+      </label>
+      <label class="wide">
+        <span>Progression</span>
+        <select id="presetSel"></select>
+      </label>
+      <label>
+        <span>BPM <output id="bpmValue">96</output></span>
+        <input id="bpmSlider" type="range" min="50" max="180" value="96" />
+      </label>
+      <label class="check">
+        <input id="seventhChk" type="checkbox" />
+        <span>7ths</span>
+      </label>
+      <label class="check">
+        <input id="loopChk" type="checkbox" />
+        <span>Loop</span>
+      </label>
+      <button id="playBtn" data-state="stopped">Play</button>
+    </div>
+
+    <div id="chordRow" class="chord-row"></div>
+
+    <footer>
+      <p>
+        Pure music-theory logic in <code>theory.js</code> (testable in plain Node).
+        Web Audio scheduling in <code>audio.js</code>. No build step, no dependencies.
+      </p>
+    </footer>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "chord-progression-gen",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Generate diatonic chord progressions in any key, hear them played live via Web Audio. Vanilla JS, no build step, pure music-theory logic decoupled from the audio engine.",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "serve": "python3 -m http.server 8080"
+  },
+  "license": "MIT"
+}
